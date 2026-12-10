@@ -31,7 +31,7 @@ O ED's Eats nasce para permitir que cada estabelecimento tenha uma loja online p
 
 ## Situação atual
 
-**Fase 0 — Fundação técnica:** stack inicial definida (Supabase/PostgreSQL + React/TypeScript), modelo conceitual documentado e primeira migração SQL criada para perfis, empresas e associações. A migração ainda não foi aplicada a um projeto Supabase; não há autenticação ou banco em execução.
+**Fundação técnica e esqueleto do app:** stack inicial definida (Supabase/PostgreSQL + React/TypeScript), modelo conceitual e migração SQL inicial criados, e painel visual inicial em `app/`. A migração ainda não foi aplicada a um projeto Supabase; autenticação e dados reais ainda não estão conectados.
 
 ## Importante
 
