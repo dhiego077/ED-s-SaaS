@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b3b25">
+<meta name="description" content="ED's Eats — sua loja, seus pedidos e seu negócio em um só lugar.">
+<title>ED's Eats — Delivery e gestão em um só lugar</title>
+<style>
+:root{--green:#0b3b25;--green2:#176b3b;--lime:#d9f36a;--yellow:#f3d84b;--ink:#17221b;--muted:#66736a;--paper:#f7f9f5;--line:#e5ebe4;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}a{color:inherit;text-decoration:none}.container{width:min(1160px,calc(100% - 40px));margin:auto}
+header{height:82px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:11px;font-weight:900;font-size:24px;letter-spacing:-1.2px;color:var(--green)}.brand-mark{width:40px;height:40px;border-radius:13px;background:var(--green);display:grid;place-items:center;color:var(--lime);font-weight:950;font-size:17px;letter-spacing:-2px}.brand small{display:block;font-size:9px;letter-spacing:2.3px;text-transform:uppercase;color:var(--muted);font-weight:800;margin-top:-3px}.nav{display:flex;gap:30px;color:#4e5c52;font-size:14px;font-weight:650}.nav a:hover{color:var(--green2)}.header-actions{display:flex;align-items:center;gap:12px}.login{font-size:14px;font-weight:750}.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 19px;border-radius:12px;background:var(--green);color:white;font-weight:800;font-size:14px;box-shadow:0 7px 16px #0b3b251c}.btn:hover{background:var(--green2);transform:translateY(-1px)}.btn.light{background:white;color:var(--green);border:1px solid var(--line);box-shadow:none}
+.hero{padding:75px 0 82px;background:radial-gradient(ellipse at 80% 30%,#eaf4d5 0,transparent 40%),linear-gradient(180deg,#fbfcf8,#f2f7ed);overflow:hidden}.hero-grid{display:grid;grid-template-columns:1fr 1.08fr;align-items:center;gap:56px}.eyebrow{display:inline-flex;align-items:center;gap:8px;background:#e9f3df;color:var(--green2);padding:8px 12px;border-radius:30px;font-size:12px;font-weight:850;letter-spacing:.4px}.dot{width:7px;height:7px;background:#4d9d55;border-radius:50%}h1{font-size:clamp(42px,5.2vw,66px);letter-spacing:-3.5px;line-height:1.02;margin:22px 0 18px;color:#123b27}h1 span{color:#559344}.lead{font-size:17px;line-height:1.7;color:#5e6c61;max-width:490px}.hero-actions{display:flex;gap:12px;align-items:center;margin-top:28px}.note{font-size:12px;color:#78847a;margin-top:18px}
+.preview-wrap{position:relative}.preview{background:#fff;border:1px solid #e4eae0;border-radius:22px;padding:16px;box-shadow:0 28px 70px #173c2220;transform:rotate(1deg)}.windowbar{display:flex;align-items:center;justify-content:space-between;padding:4px 4px 14px;border-bottom:1px solid var(--line);font-size:11px;color:#758176}.lights{display:flex;gap:5px}.lights i{width:7px;height:7px;background:#d8dfd6;border-radius:50%}.panel{display:grid;grid-template-columns:118px 1fr;min-height:300px}.side{padding:18px 10px 10px 3px;border-right:1px solid var(--line)}.sidebrand{font-size:12px;font-weight:900;color:var(--green);margin-bottom:22px}.sideitem{font-size:10px;color:#7b877d;padding:9px 8px;border-radius:7px;margin:3px 0}.sideitem.active{background:#edf5e9;color:var(--green);font-weight:850}.dash{padding:18px 8px 5px 16px}.dashhead{display:flex;justify-content:space-between;align-items:center;font-size:12px;font-weight:850;margin-bottom:13px}.today{font-size:9px;color:#7d887e;background:#f4f6f2;padding:6px 8px;border-radius:6px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.stat{padding:11px 9px;border:1px solid var(--line);border-radius:10px}.stat label{display:block;font-size:8px;color:#7a867c}.stat strong{display:block;font-size:17px;color:#183c28;margin-top:6px}.stat em{font-size:8px;color:#3d9857;font-style:normal}.chartbox{margin-top:12px;border:1px solid var(--line);border-radius:10px;padding:12px}.charttitle{font-size:9px;font-weight:850;margin-bottom:10px}.bars{height:85px;display:flex;align-items:end;gap:8px;border-bottom:1px solid #e7ece5;padding:0 8px}.bars i{flex:1;background:#b7d6a0;border-radius:4px 4px 0 0}.bars i:nth-child(3n){background:#4e9b61}.orders{margin-top:12px;display:grid;grid-template-columns:1fr 1fr;gap:8px}.order{padding:10px;border-radius:9px;background:#f7f9f5;font-size:9px;color:#68746a}.order b{display:block;color:#24432e;font-size:10px;margin-bottom:5px}.float-tag{position:absolute;background:#fff;padding:12px 15px;border:1px solid #e6ece2;border-radius:13px;box-shadow:0 12px 28px #173c2218;font-size:11px;font-weight:800;color:#31533a}.tag1{left:-24px;bottom:36px}.tag2{right:-20px;top:32px}.tagicon{display:inline-grid;place-items:center;background:#e9f4e3;color:#357b43;width:25px;height:25px;border-radius:8px;margin-right:7px}
+.section{padding:78px 0}.section-head{text-align:center;max-width:660px;margin:0 auto 38px}.kicker{text-transform:uppercase;letter-spacing:2px;font-size:10px;font-weight:900;color:#63914e}.section h2{font-size:clamp(29px,3vw,40px);letter-spacing:-1.5px;color:#173b27;margin:12px 0}.section-head p{color:#728075;line-height:1.65;font-size:15px}.features{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.feature{background:white;border:1px solid var(--line);border-radius:17px;padding:25px}.feature-icon{width:43px;height:43px;border-radius:13px;background:#edf5e7;display:grid;place-items:center;color:#3d8246;font-size:20px}.feature h3{font-size:17px;color:#1c422c;margin:18px 0 8px}.feature p{font-size:13px;color:#718075;line-height:1.65;margin:0}
+.band{background:var(--green);color:white;padding:65px 0}.bandinner{display:flex;align-items:center;justify-content:space-between;gap:25px}.band h2{font-size:clamp(27px,3vw,38px);letter-spacing:-1.3px;margin:0 0 9px}.band p{color:#c8d8ca;margin:0;font-size:14px}.band .btn{background:var(--lime);color:#183b25;box-shadow:none}
+footer{padding:28px 0;color:#7a867c;font-size:12px}.foot{display:flex;justify-content:space-between;align-items:center;gap:15px}.foot strong{color:var(--green)}
+@media(max-width:850px){.nav{display:none}.hero{padding:55px 0}.hero-grid{grid-template-columns:1fr;gap:45px}.hero-copy{text-align:center}.lead{margin:auto}.hero-actions{justify-content:center}.preview-wrap{width:min(620px,100%);margin:auto}.features{grid-template-columns:1fr 1fr}.bandinner{align-items:flex-start;flex-direction:column}}
+@media(max-width:560px){.container{width:calc(100% - 30px)}header{height:70px}.brand{font-size:21px}.brand-mark{width:36px;height:36px}.login{display:none}.btn{padding:11px 14px;font-size:12px}.hero{padding:43px 0 55px}h1{font-size:43px;letter-spacing:-2.5px}.lead{font-size:15px}.hero-actions{flex-direction:column}.preview{padding:10px;border-radius:15px}.panel{grid-template-columns:85px 1fr;min-height:250px}.sideitem{font-size:8px;padding:8px 5px}.dash{padding:13px 4px 4px 10px}.stat{padding:8px 6px}.stat strong{font-size:13px}.bars{height:65px}.float-tag{font-size:9px;padding:8px}.tag1{left:-5px;bottom:20px}.tag2{right:-4px;top:20px}.section{padding:55px 0}.features{grid-template-columns:1fr}.band{padding:48px 0}.foot{flex-direction:column;align-items:flex-start}}
+</style>
+</head>
+<body>
+<div class="container">
+<header>
+ <a class="brand" href="#" aria-label="ED's Eats início"><span class="brand-mark">ED's</span><span>ED's Eats<small>DELIVERY & GESTÃO</small></span></a>
+ <nav class="nav"><a href="#recursos">Recursos</a><a href="#gestao">Gestão</a><a href="#crm">CRM Premium</a></nav>
+ <div class="header-actions"><a class="login" href="#acesso">Entrar</a><a class="btn" href="#acesso">Começar agora</a></div>
+</header>
+</div>
+<main>
+<section class="hero">
+ <div class="container hero-grid">
+  <div class="hero-copy">
+   <span class="eyebrow"><i class="dot"></i> SUA OPERAÇÃO, MAIS INTELIGENTE</span>
+   <h1>Seu delivery.<br><span>Do seu jeito.</span></h1>
+   <p class="lead">Sua loja online, seus pedidos e a gestão do seu negócio em um só lugar. Simples para vender. Completo para administrar.</p>
+   <div class="hero-actions"><a class="btn" href="#acesso">Conheça o ED's Eats&nbsp; →</a><a class="btn light" href="#recursos">Explorar recursos</a></div>
+   <p class="note">Uma plataforma pensada para quem vive o dia a dia de um negócio de alimentação.</p>
+  </div>
+  <div class="preview-wrap">
+   <div class="preview">
+    <div class="windowbar"><span class="lights"><i></i><i></i><i></i></span><span>painel.eds-eats.com.br</span><span>●</span></div>
+    <div class="panel">
+     <aside class="side"><div class="sidebrand">ED's EATS</div><div class="sideitem active">▦ Visão geral</div><div class="sideitem">▣ Pedidos</div><div class="sideitem">◇ Produtos</div><div class="sideitem">▤ Estoque</div><div class="sideitem">▥ Relatórios</div><div class="sideitem">♙ Clientes</div></aside>
+     <div class="dash">
+      <div class="dashhead"><span>Visão geral</span><span class="today">Hoje ▾</span></div>
+      <div class="stats"><div class="stat"><label>Vendas hoje</label><strong>R$ 1.284</strong><em>↑ 12,8%</em></div><div class="stat"><label>Pedidos</label><strong>38</strong><em>↑ 8,2%</em></div><div class="stat"><label>Ticket médio</label><strong>R$ 33,78</strong><em>↑ 4,1%</em></div></div>
+      <div class="chartbox"><div class="charttitle">Vendas ao longo do dia</div><div class="bars"><i style="height:24%"></i><i style="height:35%"></i><i style="height:28%"></i><i style="height:48%"></i><i style="height:42%"></i><i style="height:68%"></i><i style="height:56%"></i><i style="height:86%"></i><i style="height:72%"></i><i style="height:100%"></i></div></div>
+      <div class="orders"><div class="order"><b>● Pedido #1048</b>Em preparo · R$ 48,90</div><div class="order"><b>● Pedido #1047</b>A caminho · R$ 32,00</div></div>
+     </div>
+    </div>
+   </div>
+   <div class="float-tag tag1"><span class="tagicon">✓</span>Pedidos organizados</div><div class="float-tag tag2"><span class="tagicon">↗</span>Vendas em tempo real</div>
+  </div>
+ </div>
+</section>
+<section class="section" id="recursos">
+ <div class="container">
+  <div class="section-head"><span class="kicker">Tudo conectado</span><h2>Mais tempo para cuidar do seu negócio.</h2><p>O ED's Eats reúne as ferramentas essenciais para transformar a rotina do delivery em uma operação mais simples e organizada.</p></div>
+  <div class="features" id="gestao">
+   <article class="feature"><div class="feature-icon">▣</div><h3>Pedidos em um só lugar</h3><p>Acompanhe cada pedido, organize etapas de preparo e entrega e consulte todo o histórico da operação.</p></article>
+   <article class="feature"><div class="feature-icon">▤</div><h3>Estoque e produtos</h3><p>Gerencie seu cardápio, adicionais, disponibilidade e movimentações de estoque pelo painel.</p></article>
+   <article class="feature"><div class="feature-icon">▥</div><h3>Indicadores do negócio</h3><p>Visualize faturamento, ticket médio, produtos mais vendidos e horários de maior movimento.</p></article>
+   <article class="feature"><div class="feature-icon">✳</div><h3>Sua marca, suas cores</h3><p>Personalize a loja online com sua identidade, fotos, categorias, horários e regras de entrega.</p></article>
+   <article class="feature" id="crm"><div class="feature-icon">♙</div><h3>CRM Premium</h3><p>Entenda a recorrência dos clientes, crie segmentos e planeje campanhas relevantes.</p></article>
+   <article class="feature"><div class="feature-icon">⌁</div><h3>Experiência simples</h3><p>Uma vitrine rápida e responsiva para o cliente escolher, pedir e acompanhar pelo celular.</p></article>
+  </div>
+ </div>
+</section>
+<section class="band" id="acesso"><div class="container bandinner"><div><h2>Seu negócio merece uma gestão melhor.</h2><p>O ED's Eats está em construção. Em breve, uma nova forma de administrar seu delivery.</p></div><a class="btn" href="https://github.com/dhiego077/ED-s-SaaS">Acompanhar o projeto&nbsp; ↗</a></div></section>
+</main>
+<footer><div class="container foot"><a class="brand" href="#"><span class="brand-mark">ED's</span><span>ED's Eats<small>DELIVERY & GESTÃO</small></span></a><span>© 2026 ED's Eats · Plataforma em desenvolvimento</span></div></footer>
+</body>
+</html>
