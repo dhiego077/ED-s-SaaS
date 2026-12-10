@@ -7,11 +7,13 @@ O roteiro prioriza uma fundação segura antes de adicionar funcionalidades. Cad
 - [x] Definir visão e princípios do produto.
 - [x] Registrar requisitos essenciais.
 - [x] Registrar arquitetura multi-tenant e princípios de segurança.
-- [ ] Definir stack e modelo de dados detalhado.
+- [x] Definir stack inicial (Supabase/PostgreSQL + React/TypeScript).
+- [x] Documentar modelo de dados conceitual.
+- [x] Criar primeira migração SQL de identidade e multiempresa (ainda não aplicada).
 - [ ] Definir identidade visual e localizar o símbolo original da ED's.
 
 ## Fase 1 — Estrutura e acesso
-- [ ] Criar estrutura do projeto e ambientes.
+- [ ] Criar estrutura da aplicação em `app/` e ambientes.
 - [ ] Implementar autenticação.
 - [ ] Implementar cadastro de empresa e associação do primeiro proprietário.
 - [ ] Implementar papéis e permissões.
