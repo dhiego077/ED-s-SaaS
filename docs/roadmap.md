@@ -13,7 +13,7 @@ O roteiro prioriza uma fundação segura antes de adicionar funcionalidades. Cad
 - [ ] Definir identidade visual e localizar o símbolo original da ED's.
 
 ## Fase 1 — Estrutura e acesso
-- [ ] Criar estrutura da aplicação em `app/` e ambientes.
+- [x] Criar estrutura inicial da aplicação em `app/` (Vite + React + TypeScript).
 - [ ] Implementar autenticação.
 - [ ] Implementar cadastro de empresa e associação do primeiro proprietário.
 - [ ] Implementar papéis e permissões.
