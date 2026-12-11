@@ -1,6 +1,6 @@
 # Decisão técnica inicial — ED's Eats
 
-**Status:** proposta técnica adotada para a primeira implementação; revisar após prova de conceito e antes de produção.
+**Status:** stack escolhida e aprovada para a implementação inicial. A arquitetura será reavaliada após a prova de conceito e antes da produção.
 
 ## Stack
 
